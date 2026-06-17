@@ -1,0 +1,11 @@
+{
+  "language": "en",
+  "last_input_dir": "",
+  "last_output_dir": "",
+  "default_preset": "Kodak Portra 400",
+  "default_output_format": "jpeg",
+  "jpeg_quality": 90,
+  "window_geometry": "1336x800+100+111",
+  "theme": "dark",
+  "use_lightroom_bridge": false
+}
