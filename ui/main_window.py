@@ -29,10 +29,12 @@ from ui.preset_panel import PresetPanel
 from ui.preview_panel import PreviewPanel
 from ui.settings_dialog import SettingsDialog
 from ui.tuning_panel import TuningPanel
+from paths import user_data_dir
 
-APP_ROOT = Path(__file__).resolve().parent.parent
-CONFIG_PATH = APP_ROOT / "config.json"
-CUSTOM_PRESETS_PATH = APP_ROOT / "presets" / "custom_presets.json"
+# Writable locations (persist next to the user's profile when frozen).
+DATA_DIR = user_data_dir()
+CONFIG_PATH = DATA_DIR / "config.json"
+CUSTOM_PRESETS_PATH = DATA_DIR / "presets" / "custom_presets.json"
 
 DEFAULT_CONFIG = {
     "language": "en",

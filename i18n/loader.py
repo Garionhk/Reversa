@@ -8,9 +8,12 @@ file is missing, and to the raw key when a string is missing.
 from __future__ import annotations
 
 import json
-from pathlib import Path
 
-I18N_DIR = Path(__file__).resolve().parent
+from paths import resource_dir
+
+# Resolve via resource_dir so language files are found both in development
+# and inside a PyInstaller bundle (sys._MEIPASS/i18n).
+I18N_DIR = resource_dir() / "i18n"
 
 
 class I18n:
