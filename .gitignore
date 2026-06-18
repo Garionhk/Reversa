@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# OS junk
+.DS_Store
+
+# Editor / tooling local settings
+.claude/
+
+# Runtime-generated (per-user) data — regenerated on first run
+config.json
+presets/custom_presets.json
